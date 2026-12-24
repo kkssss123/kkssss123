@@ -13,4 +13,4 @@ Computer Science student interested in backend development, systems programming,
 
 ## Tools & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions,aws&perline=5" />
+<img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions,aws,sqlite&perline=6" />
