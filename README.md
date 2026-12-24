@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**kkssss123/kkssss123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student interested in backend development, systems programming, networking, and infrastructure.
 
-Here are some ideas to get you started:
+## Projects
+- **MyGo** — Personal file server written in Go
+- **MyGoTracer** — CLI tool for analyzing MyGo logs
+- **MyGo-Controller** — Multi-user environment manager for MyGo
+- **rusty_shell** — Shell wrapper written in Rust
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+
+<img src="https://skillicons.dev/icons?i=go,rust,c,python,java&perline=5" />
+
+## Tools & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions,aws&perline=5" />
